@@ -28,6 +28,36 @@ label start:
 
     e "Once you add a story, pictures, and music, you can release it to the world!"
 
+    hide eileen happy
+    show eileen sad
+
+    e "WAAAAHHHH"
+
+    menu: 
+        "Hug them":
+            jump hug
+        
+        "Run away crying":
+            jump runaway
+
+    label hug: 
+        hide eileen sad
+        show eileen open arms 
+        e "COME HERE GUYS WAAAH"
+        e "I NEED A HUG"
+        return
+
+    label runaway: 
+        hide eileen sad 
+        show eileen scared 
+        e "You guys-"
+        e "You aren't real!"
+        e "Real friends wouldnt do that!"
+        hide eileen scared
+        show eileen running 
+        e "Catch me if you can losers!"
+        "Eileen ran away."
+
     # This ends the game.
 
     return
